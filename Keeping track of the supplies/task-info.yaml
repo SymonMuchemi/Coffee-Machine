@@ -1,0 +1,15 @@
+type: remote_edu
+files:
+  - name: main.go
+    visible: true
+    learner_created: false
+  - name: tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/194/stages/969/implement#comment
+check_profile: hyperskill_go
+status: Solved
+feedback:
+  message: <html>Can't post a submission for this stage. Upgrade your subscription.</html>
+  time: "Fri, 28 Nov 2025 10:47:53 UTC"
+record: 5
